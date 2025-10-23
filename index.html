@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>邱乃文｜旅遊顧問</title>
+  <style>
+    body {
+      font-family: "Noto Sans TC", sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f5ef;
+      color: #4a3f35;
+    }
+
+    header {
+      background-color: #fffdf8;
+      color: #5c4b3c;
+      text-align: center;
+      padding: 60px 20px 40px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .profile-photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid #f9f5ef;
+      object-fit: cover;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    header h1 {
+      margin: 10px 0 5px;
+      font-size: 2em;
+      color: #3e342a;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 1.2em;
+      color: #7a6a56;
+    }
+
+    section {
+      max-width: 720px;
+      margin: 50px auto;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      padding: 40px 30px;
+      line-height: 1.9;
+    }
+
+    section h2 {
+      color: #3f362c;
+      border-left: 4px solid #d2b48c;
+      padding-left: 10px;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    footer {
+      background-color: #fffdf8;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.95em;
+      color: #7b6a55;
+      border-top: 1px solid #e6ded3;
+    }
+
+    a {
+      color: #b3885e;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      color: #8b6b48;
+      text-decoration: underline;
+    }
+
+    /* 新增浮動按鈕樣式 */
+    #consultBtn {
+      position: fixed;
+      bottom: 250px;
+      right: 30px;
+      background-color: #b3885e;
+      color: #fff;
+      border: none;
+      padding: 15px 25px;
+      font-size: 1.1em;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: background-color 0.3s, transform 0.2s;
+      z-index: 1000;
+    }
+
+    #consultBtn:hover {
+      background-color: #8b6b48;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="travel planner.jpg" alt="邱乃文照片" class="profile-photo">
+    <h1>邱乃文</h1>
+    <p>旅遊顧問</p>
+  </header>
+
+  <section>
+    <h2>關於我</h2>
+    <p>
+      您好！我是邱乃文，一位熱愛旅遊與分享的旅遊顧問。  
+      我相信旅行不只是移動，而是一次心靈與文化的交流。  
+      無論是深度文化體驗還是輕鬆度假，我都樂於為您規劃最合適的旅程。  
+      希望每一次出發，都能成為您最難忘的回憶。
+    </p>
+  </section>
+
+  <footer>
+    <p>📧 聯絡信箱：<a href="mailto:ellen@gmail.com">ellen@gmail.com</a></p>
+    <p>📞 連絡電話：<a href="tel:0988000000">0988-000000</a></p>
+    <p>📱 社群連結：<a href="https://www.instagram.com/dlwlrma/">instagram.com/ellen/</a></p>
+  </footer>
+
+  <!-- 浮動按鈕 -->
+  <button id="consultBtn">前往諮詢 !</button>
+
+  <!-- 引入 JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
